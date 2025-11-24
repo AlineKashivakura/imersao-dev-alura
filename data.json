@@ -1,0 +1,43 @@
+[
+{
+    "nome":"Life is Strange",
+    "descricao": "Life Is Strange é um jogo eletrônico episódico de aventura gráfica.",
+    "ano": 2015,
+    "link": "https://lifeisstrange.square-enix-games.com/en-us"
+},
+
+{
+    "nome": "The Last of Us",
+    "descricao": "The Last of Us é um jogo eletrônico de ação-aventura e sobrevivência.",
+    "ano": 2013,
+    "link": "https://www.playstation.com/pt-br/games/the-last-of-us-part-i/" 
+},
+
+{
+    "nome": "Red Dead Redemption 2",
+    "descricao": "Red Dead Redemption 2 é um jogo eletrônico de ação-aventura desenvolvido e publicado pela Rockstar Games.",
+    "ano": 2018,
+    "link": "https://www.rockstargames.com/reddeadredemption2/br"
+},
+
+{
+    "nome": "The Witcher 3: Wild Hunt",
+    "descricao": "The Witcher 3: Wild Hunt é um jogo eletrônico de RPG de ação em mundo aberto desenvolvido pela CD Projekt RED.",
+    "ano": 2015,
+    "link": "https://www.thewitcher.com/br/pt/witcher3"
+},
+
+{
+    "nome": "God of War",
+    "descricao": "God of War é um jogo eletrônico de ação-aventura desenvolvido pela Santa Monica Studio e publicado pela Sony Interactive Entertainment.",
+    "ano": 2018,
+    "link": "https://www.playstation.com/pt-br/games/god-of-war/"
+},
+
+{
+    "nome": "Hollow Knight",
+    "descricao": "Hollow Knight é um jogo eletrônico de ação e aventura do gênero metroidvania desenvolvido e publicado pela Team Cherry.",
+    "ano": 2017,
+    "link": "https://www.hollowknight.com/"
+}
+] 
