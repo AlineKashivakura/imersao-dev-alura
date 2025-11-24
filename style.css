@@ -5,10 +5,10 @@
 }
 
 :root {
-    --primary-color: #5cb5d8; /* Define uma variável de cor primária (azul claro) para reutilização. */
-    --secondary-color: #7ad55e; /* Define uma variável de cor secundária (cinza claro). */
-    --tertiary-color: #394551; /* Define uma variável de cor terciária (cinza médio). */
-    --bg-color: #072721; /* Define uma variável para a cor de fundo (cinza escuro). */
+    --primary-color: #8AA6A3; /* Define uma variável de cor primária para reutilização. */
+    --secondary-color: #BFBFBF; /* Define uma variável de cor secundária. */
+    --tertiary-color: #4C5958; /* Define uma variável de cor terciária. */
+    --bg-color: #10403B; /* Define uma variável para a cor de fundo. */
 }
 
 body {
@@ -237,4 +237,5 @@ article a:hover {
     button { /* Estiliza o botão em telas muito pequenas. */
         margin-top: 1rem; /* Adiciona uma margem no topo do botão. */
     }
+
 }
